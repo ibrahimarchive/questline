@@ -1,6 +1,6 @@
 # Questline
 
-A local-first desktop companion for earning Discord quest progress without installing the full game.
+A local-first desktop companion for earning Discord quest progress without installing the full game. It can complete multiple quests at once.
 
 Questline searches Discord's detectable-game catalog and launches a tiny session runner under a game's real executable name. Discord's own game detection sees the activity while the quest timer runs. No game downloads, account login, or Discord tokens.
 
