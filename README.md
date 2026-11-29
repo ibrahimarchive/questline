@@ -1,10 +1,27 @@
-# Questline
+# <img src="public/logo.svg" width="32" alt="" /> Questline
 
 A local-first desktop companion for earning Discord quest progress without installing the full game.
 
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4?logo=windows&logoColor=white)](https://github.com/ibrahimarchive/questline/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Node](https://img.shields.io/badge/node-%E2%89%A522.12-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Electron](https://img.shields.io/badge/electron-45-47848F?logo=electron&logoColor=white)](https://www.electronjs.org)
+[![Vue](https://img.shields.io/badge/vue-3-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org)
+
 Questline searches Discord's detectable-game catalog and launches a tiny session runner under a game's real executable name. Discord's own game detection sees the activity while the quest timer runs. No game downloads, account login, or Discord tokens.
 
-![Questline quest board](screenshots/questline-session.png)
+> [!NOTE]
+> Questline is an unofficial tool. See the [Disclaimer](#disclaimer) before using it.
+
+## Screenshots
+
+| Quest board | Search |
+| --- | --- |
+| ![Quest board](screenshots/questline-session.png) | ![Search](screenshots/questline-search.png) |
+
+| Activity log | Settings |
+| --- | --- |
+| ![Activity log](screenshots/questline-activity.png) | ![Settings](screenshots/questline-settings.png) |
 
 ## Features
 
@@ -15,6 +32,19 @@ Questline searches Discord's detectable-game catalog and launches a tiny session
 - Catalog refresh from Discord's public API, with bundled and cached fallbacks
 - Catppuccin Mocha interface
 - Optional Rich Presence preview (cosmetic only; does not count toward quests)
+
+## Contents
+
+- [Requirements](#requirements)
+- [Download](#download)
+- [Run from source](#run-from-source)
+- [How it works](#how-it-works)
+- [Project structure](#project-structure)
+- [Development commands](#development-commands)
+- [Data and privacy](#data-and-privacy)
+- [Troubleshooting](#troubleshooting)
+- [Disclaimer](#disclaimer)
+- [License](#license)
 
 ## Requirements
 

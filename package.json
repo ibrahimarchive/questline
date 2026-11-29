@@ -1,7 +1,7 @@
 {
   "name": "questline",
   "productName": "Questline",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A desktop companion for completing Discord quests without installing the full game.",
   "main": "electron/main.mjs",
   "type": "module",
